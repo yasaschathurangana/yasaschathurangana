@@ -17,6 +17,7 @@
 
 ---
 
+
 ## 👨‍💻 About Me
 
 <img align="right" width="250" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" alt="Coding animation"/>
