@@ -61,14 +61,6 @@ I'm a Software Engineering student passionate about designing, developing, and i
 
 <br>
 
-<br>
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=yasaschathurangana&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
 ## 🌐 Connect With Me
 
 <p align="center">
