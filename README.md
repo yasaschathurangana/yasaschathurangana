@@ -1,4 +1,4 @@
-<h1 align="center"> 👋 Hi, I'm Yasas Isuru Chathurangana </h1>
+<h1 align="center"> 👋 Hi, I'm Yasas </h1>
 
 <h3 align="center">Software Engineer in Training | Competitive Programmer | Full Stack Developer</h3>
 
